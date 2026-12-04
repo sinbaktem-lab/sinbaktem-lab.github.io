@@ -1,0 +1,53 @@
+{
+ "updated": "2026-12-03T20:05:04+09:00",
+ "items": [
+  {
+   "no": 104,
+   "name": "비나잇 가열식 가습기",
+   "blurb": "정해 둔 습도에 맞춰 켜졌다 꺼지는 가열식",
+   "category": "가전",
+   "cover": "covers/104.webp",
+   "cover_sm": "covers/104_sm.webp",
+   "link": "https://link.coupang.com/a/i88vDvG1Ia",
+   "reel": "https://www.instagram.com/reel/Dge-O4aAn7F/",
+   "date": "2026-12-03",
+   "status": "live"
+  },
+  {
+   "no": 103,
+   "name": "풀라스 보풀제거기",
+   "blurb": "세기 3단·6중 칼날, 충전해서 쓰는 보풀제거기",
+   "category": "의류",
+   "cover": "covers/103.webp",
+   "cover_sm": "covers/103_sm.webp",
+   "link": "https://link.coupang.com/a/i88vwyQ8se",
+   "reel": "https://www.instagram.com/reel/DgcZfaOATLm/",
+   "date": "2026-12-02",
+   "status": "live"
+  },
+  {
+   "no": 102,
+   "name": "리바인 무선 청소솔",
+   "blurb": "솔 9종을 바꿔 끼우는 무선 전동 청소솔",
+   "category": "청소",
+   "cover": "covers/102.webp",
+   "cover_sm": "covers/102_sm.webp",
+   "link": "https://link.coupang.com/a/i88vpC1OTc",
+   "reel": "https://www.instagram.com/reel/DgZ0o5ug8KW/",
+   "date": "2026-12-01",
+   "status": "live"
+  },
+  {
+   "no": 101,
+   "name": "매그드레인 하수구 트랩",
+   "blurb": "물 내려갈 때만 열리는 자석 밸브 트랩",
+   "category": "욕실",
+   "cover": "covers/101.webp",
+   "cover_sm": "covers/101_sm.webp",
+   "link": "https://link.coupang.com/a/i88viR8vxk",
+   "reel": "https://www.instagram.com/reel/DgW9ef9RsWJ/",
+   "date": "2026-11-30",
+   "status": "live"
+  }
+ ]
+}
