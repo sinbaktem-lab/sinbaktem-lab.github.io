@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:00:16+09:00",
+ "updated": "2026-12-08T19:50:41+09:00",
  "items": [
   {
    "no": 120,
@@ -10,6 +10,18 @@
    "cover_sm": "covers/120_sm.webp",
    "link": "https://link.coupang.com/a/jiXRBJyr7I",
    "reel": "https://www.instagram.com/reel/Dgq9LschSZ7/",
+   "date": "2026-12-08",
+   "status": "live"
+  },
+  {
+   "no": 109,
+   "name": "마그네틱 와인 텀블러",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/109.webp",
+   "cover_sm": "covers/109_sm.webp",
+   "link": "https://link.coupang.com/a/jeudUBfnMq",
+   "reel": null,
    "date": "2026-12-08",
    "status": "live"
   },
