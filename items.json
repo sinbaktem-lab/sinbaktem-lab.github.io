@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:00:12+09:00",
+ "updated": "2026-12-09T19:52:41+09:00",
  "items": [
   {
    "no": 121,
@@ -23,6 +23,18 @@
    "link": "https://link.coupang.com/a/jiXRBJyr7I",
    "reel": "https://www.instagram.com/reel/Dgq9LschSZ7/",
    "date": "2026-12-08",
+   "status": "live"
+  },
+  {
+   "no": 110,
+   "name": "어린이 디지털 현미경",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/110.webp",
+   "cover_sm": "covers/110_sm.webp",
+   "link": "https://link.coupang.com/a/jeupKnglK8",
+   "reel": null,
+   "date": "2026-12-09",
    "status": "live"
   },
   {
