@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:00:14+09:00",
+ "updated": "2026-12-10T19:57:35+09:00",
  "items": [
   {
    "no": 122,
@@ -35,6 +35,18 @@
    "link": "https://link.coupang.com/a/jiXRBJyr7I",
    "reel": "https://www.instagram.com/reel/Dgq9LschSZ7/",
    "date": "2026-12-08",
+   "status": "live"
+  },
+  {
+   "no": 111,
+   "name": "자전거 플립 시계",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/111.webp",
+   "cover_sm": "covers/111_sm.webp",
+   "link": "https://link.coupang.com/a/jeH95ndiJo",
+   "reel": null,
+   "date": "2026-12-10",
    "status": "live"
   },
   {
