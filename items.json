@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:00:14+09:00",
+ "updated": "2026-12-11T20:00:14+09:00",
  "items": [
   {
    "no": 123,
@@ -47,6 +47,18 @@
    "link": "https://link.coupang.com/a/jiXRBJyr7I",
    "reel": "https://www.instagram.com/reel/Dgq9LschSZ7/",
    "date": "2026-12-08",
+   "status": "live"
+  },
+  {
+   "no": 112,
+   "name": "쿠민 진공포장기",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/112.webp",
+   "cover_sm": "covers/112_sm.webp",
+   "link": "https://link.coupang.com/a/jouSirQRJA",
+   "reel": "https://www.instagram.com/reel/DgzibYkoG37/",
+   "date": "2026-12-11",
    "status": "live"
   },
   {
