@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-10T20:07:45+09:00",
+ "updated": "2026-12-11T12:00:14+09:00",
  "items": [
+  {
+   "no": 123,
+   "name": "큐비찌 아쿠아리움",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/123.webp",
+   "cover_sm": "covers/123_sm.webp",
+   "link": "https://link.coupang.com/a/jnWzAPBUs0",
+   "reel": "https://www.instagram.com/reel/Dgys9TrBDm9/",
+   "date": "2026-12-11",
+   "status": "live"
+  },
   {
    "no": 122,
    "name": "코릭 접이식 전기포트",
