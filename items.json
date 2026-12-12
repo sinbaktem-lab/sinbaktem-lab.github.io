@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-12T20:49:01+09:00",
+ "updated": "2026-12-12T20:50:20+09:00",
  "items": [
+  {
+   "no": 140,
+   "name": "액체 자석",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/140.webp",
+   "cover_sm": "covers/140_sm.webp",
+   "link": "https://link.coupang.com/a/joMxEoRoQu",
+   "reel": null,
+   "date": "2026-12-12",
+   "status": "live"
+  },
+  {
+   "no": 139,
+   "name": "황금알 에그 스피너",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/139.webp",
+   "cover_sm": "covers/139_sm.webp",
+   "link": "https://link.coupang.com/a/joCJibPKXk",
+   "reel": null,
+   "date": "2026-12-12",
+   "status": "live"
+  },
+  {
+   "no": 138,
+   "name": "홀로그램 팬",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/138.webp",
+   "cover_sm": "covers/138_sm.webp",
+   "link": "https://link.coupang.com/a/joCJaxerts",
+   "reel": null,
+   "date": "2026-12-12",
+   "status": "live"
+  },
   {
    "no": 113,
    "name": "농구골대 빨래바구니",
