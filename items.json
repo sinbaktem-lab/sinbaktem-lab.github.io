@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T20:00:12+09:00",
+ "updated": "2026-12-12T20:49:01+09:00",
  "items": [
+  {
+   "no": 113,
+   "name": "농구골대 빨래바구니",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/113.webp",
+   "cover_sm": "covers/113_sm.webp",
+   "link": "https://link.coupang.com/a/jp9L7qLbxY",
+   "reel": "https://www.instagram.com/reel/Dg2HOo6hRJ8/",
+   "date": "2026-12-12",
+   "status": "live"
+  },
   {
    "no": 124,
    "name": "얼음틀 물병",
@@ -11,6 +23,18 @@
    "link": "https://link.coupang.com/a/jpBtLokZaf",
    "reel": "https://www.instagram.com/reel/Dg1QXrfqa8D/",
    "date": "2026-12-12",
+   "status": "live"
+  },
+  {
+   "no": 112,
+   "name": "쿠민 진공포장기",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/112.webp",
+   "cover_sm": "covers/112_sm.webp",
+   "link": "https://link.coupang.com/a/jouSirQRJA",
+   "reel": "https://www.instagram.com/reel/DgzibYkoG37/",
+   "date": "2026-12-11",
    "status": "live"
   },
   {
@@ -26,6 +50,18 @@
    "status": "live"
   },
   {
+   "no": 111,
+   "name": "자전거 플립 시계",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/111.webp",
+   "cover_sm": "covers/111_sm.webp",
+   "link": "https://link.coupang.com/a/jeH95ndiJo",
+   "reel": "https://www.instagram.com/reel/Dgw_zVhAG5V/",
+   "date": "2026-12-10",
+   "status": "live"
+  },
+  {
    "no": 122,
    "name": "코릭 접이식 전기포트",
    "blurb": "",
@@ -35,6 +71,18 @@
    "link": "https://link.coupang.com/a/jmhFvQwjv2",
    "reel": "https://www.instagram.com/reel/DgwGvtAO50u/",
    "date": "2026-12-10",
+   "status": "live"
+  },
+  {
+   "no": 110,
+   "name": "어린이 디지털 현미경",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/110.webp",
+   "cover_sm": "covers/110_sm.webp",
+   "link": "https://link.coupang.com/a/jeupKnglK8",
+   "reel": "https://www.instagram.com/reel/Dgua-UhA8yi/",
+   "date": "2026-12-09",
    "status": "live"
   },
   {
@@ -59,54 +107,6 @@
    "link": "https://link.coupang.com/a/jiXRBJyr7I",
    "reel": "https://www.instagram.com/reel/Dgq9LschSZ7/",
    "date": "2026-12-08",
-   "status": "live"
-  },
-  {
-   "no": 113,
-   "name": "농구골대 빨래바구니",
-   "blurb": "",
-   "category": "생활",
-   "cover": "covers/113.webp",
-   "cover_sm": "covers/113_sm.webp",
-   "link": "https://link.coupang.com/a/jp9L7qLbxY",
-   "reel": "https://www.instagram.com/reel/Dg2HOo6hRJ8/",
-   "date": "2026-12-12",
-   "status": "live"
-  },
-  {
-   "no": 112,
-   "name": "쿠민 진공포장기",
-   "blurb": "",
-   "category": "생활",
-   "cover": "covers/112.webp",
-   "cover_sm": "covers/112_sm.webp",
-   "link": "https://link.coupang.com/a/jouSirQRJA",
-   "reel": "https://www.instagram.com/reel/DgzibYkoG37/",
-   "date": "2026-12-11",
-   "status": "live"
-  },
-  {
-   "no": 111,
-   "name": "자전거 플립 시계",
-   "blurb": "",
-   "category": "생활",
-   "cover": "covers/111.webp",
-   "cover_sm": "covers/111_sm.webp",
-   "link": "https://link.coupang.com/a/jeH95ndiJo",
-   "reel": "https://www.instagram.com/reel/Dgw_zVhAG5V/",
-   "date": "2026-12-10",
-   "status": "live"
-  },
-  {
-   "no": 110,
-   "name": "어린이 디지털 현미경",
-   "blurb": "",
-   "category": "생활",
-   "cover": "covers/110.webp",
-   "cover_sm": "covers/110_sm.webp",
-   "link": "https://link.coupang.com/a/jeupKnglK8",
-   "reel": "https://www.instagram.com/reel/Dgua-UhA8yi/",
-   "date": "2026-12-09",
    "status": "live"
   },
   {
