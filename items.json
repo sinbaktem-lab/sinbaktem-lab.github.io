@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-13T20:00:15+09:00",
+ "updated": "2026-12-13T20:59:25+09:00",
  "items": [
+  {
+   "no": 147,
+   "name": "EMO 데스크 펫 로봇",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/147.webp",
+   "cover_sm": "covers/147_sm.webp",
+   "link": "https://link.coupang.com/a/jqXIaNYsua",
+   "reel": null,
+   "date": "2026-12-13",
+   "status": "live"
+  },
+  {
+   "no": 146,
+   "name": "자석 철가루 모래시계",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/146.webp",
+   "cover_sm": "covers/146_sm.webp",
+   "link": "https://link.coupang.com/a/jqXH3fX73A",
+   "reel": null,
+   "date": "2026-12-13",
+   "status": "live"
+  },
+  {
+   "no": 145,
+   "name": "데스크 펀치볼",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/145.webp",
+   "cover_sm": "covers/145_sm.webp",
+   "link": "https://link.coupang.com/a/jqXHWoK1cW",
+   "reel": null,
+   "date": "2026-12-13",
+   "status": "live"
+  },
   {
    "no": 114,
    "name": "실리콘 누수 방지 커버",
