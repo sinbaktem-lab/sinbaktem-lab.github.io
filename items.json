@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T20:50:20+09:00",
+ "updated": "2026-12-13T12:00:14+09:00",
  "items": [
+  {
+   "no": 125,
+   "name": "레이캅 RS5 펫플러스2",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/125.webp",
+   "cover_sm": "covers/125_sm.webp",
+   "link": "https://link.coupang.com/a/jrgnDVYdqu",
+   "reel": "https://www.instagram.com/reel/Dg31HqvtOqB/",
+   "date": "2026-12-13",
+   "status": "live"
+  },
   {
    "no": 140,
    "name": "액체 자석",
