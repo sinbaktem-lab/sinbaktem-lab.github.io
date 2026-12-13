@@ -41,16 +41,17 @@
     return x;
   }
 
-  /* 찾기 규칙: 숫자면 번호(일치 → 그 상품, 두 자리 이하면 앞자리 맞는 목록), 글자면 이름·소개·분류 부분 일치 */
+  /* 찾기 규칙: 숫자면 번호(일치 → 그 상품, 두 자리 이하면 안내와 앞자리 맞는 목록), 글자면 이름·소개·분류 부분 일치 */
   function search(raw) {
     var s = String(raw || "").trim();
     if (!s) return { kind: "empty" };
     var digits = s.replace(/^(no\.?|#)\s*/i, "").replace(/\s*번$/, "");
+    if (/^\d+\s*\/\s*\d+$/.test(digits)) return { kind: "sequence" };
     if (/^\d+$/.test(digits)) {
       var key = String(parseInt(digits, 10));
       if (byNo[key]) return { kind: "hit", item: byNo[key] };
       var pre = items.filter(function (it) { return it.no.indexOf(digits) === 0; });
-      if (pre.length && digits.length < 3) return { kind: "list", list: pre, label: digits + "으로 시작하는 번호" };
+      if (pre.length && digits.length < 3) return { kind: "list", list: pre, label: "쇼츠는 고정 댓글의 상품 번호를 입력하세요 · " + digits + "로 시작하는 상품" };
       return { kind: "miss", no: digits };
     }
     var n = norm(s);
@@ -190,8 +191,12 @@
       result.appendChild(rows(state.label, state.list));
     } else {
       stage.classList.add("is-miss");
+      if (state.kind === "sequence") {
+        result.appendChild(miss("영상 속 상품 순서예요", "고정 댓글에서 상품 이름 옆 번호를 확인해 주세요."));
+        return;
+      }
       var head = state.no ? state.no + "번은 아직 없어요" : "‘" + state.text + "’ 상품은 아직 없어요";
-      var sub = (state.no && +state.no < 101) ? "영상 위쪽의 ‘1/3’ 같은 순서 말고, 고정 댓글에 적힌 세 자리 번호를 넣어 주세요."
+      var sub = (state.no && +state.no < 101) ? "영상 위쪽의 ‘1/3’ 같은 순서 말고, 고정 댓글에 적힌 상품 번호를 넣어 주세요."
               : latest ? (state.no ?"가장 최근 번호는 " + latest + "번이에요. 아래 최근 번호에서 골라 보세요."
                                    : "번호로 찾거나 아래 목록에서 골라 보세요.")
                        : "첫 상품이 곧 올라와요.";
@@ -218,7 +223,7 @@
     isNumeric = on;
     modeBtn.textContent = on ? "이름으로 찾기" : "번호로 찾기";
     q.inputMode = on ? "numeric" : "text";
-    q.placeholder = on ? "번호 입력" : "이름 입력";
+    q.placeholder = on ? "상품 번호 입력" : "이름 입력";
     q.classList.toggle("is-text", !on);
   }
 

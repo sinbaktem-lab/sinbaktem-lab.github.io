@@ -14,7 +14,7 @@
 <link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/app.css?v=39a1fa6cd4">
 <script src="assets/boot.js?v=4edf811fc0"></script>
-<script src="assets/app.js?v=a9ea52fe00" defer></script>
+<script src="assets/app.js?v=4e84e524fe" defer></script>
 <script data-goatcounter="https://sinbaktem.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
 <body>
@@ -35,11 +35,12 @@
   <p class="notice">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 
   <section class="finder" aria-labelledby="finder-h">
-    <h1 id="finder-h" class="finder-h">영상에서 본 번호를 넣어 주세요</h1>
+    <h1 id="finder-h" class="finder-h">상품 번호로 찾기</h1>
+    <p id="number-tip" class="list-h">쇼츠는 고정 댓글, 릴스는 영상 끝에 나온 상품 번호를 입력해 주세요.</p>
     <form class="field" role="search" action="./" method="get" autocomplete="off">
       <label class="field-k" for="q" id="q-k">No.</label>
       <input class="field-in" id="q" name="n" type="search" inputmode="numeric" enterkeyhint="search"
-             placeholder="번호 입력" maxlength="20" spellcheck="false" autocapitalize="off">
+             aria-describedby="number-tip" placeholder="상품 번호 입력" maxlength="20" spellcheck="false" autocapitalize="off">
       <button class="field-x" type="button" hidden aria-label="지우기">
         <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m5.5 5.5 9 9m0-9-9 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
       </button>
