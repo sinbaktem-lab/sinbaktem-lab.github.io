@@ -191,7 +191,8 @@
     } else {
       stage.classList.add("is-miss");
       var head = state.no ? state.no + "번은 아직 없어요" : "‘" + state.text + "’ 상품은 아직 없어요";
-      var sub = latest ? (state.no ? "가장 최근 번호는 " + latest + "번이에요. 아래 최근 번호에서 골라 보세요."
+      var sub = (state.no && +state.no < 101) ? "영상 위쪽의 ‘1/3’ 같은 순서 말고, 고정 댓글에 적힌 세 자리 번호를 넣어 주세요."
+              : latest ? (state.no ?"가장 최근 번호는 " + latest + "번이에요. 아래 최근 번호에서 골라 보세요."
                                    : "번호로 찾거나 아래 목록에서 골라 보세요.")
                        : "첫 상품이 곧 올라와요.";
       result.appendChild(miss(head, sub));
