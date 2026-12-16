@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T12:00:14+09:00",
+ "updated": "2026-12-16T20:00:14+09:00",
  "items": [
+  {
+   "no": 118,
+   "name": "카누들 쉐이프 이스케이프",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/118.webp",
+   "cover_sm": "covers/118_sm.webp",
+   "link": "https://link.coupang.com/a/jwNosEtMfQ",
+   "reel": "https://www.instagram.com/reel/DhAad9TM2Wd/",
+   "date": "2026-12-16",
+   "status": "live"
+  },
   {
    "no": 128,
    "name": "바이챈스 자동 세제 디스펜서",
