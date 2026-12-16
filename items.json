@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T20:00:16+09:00",
+ "updated": "2026-12-16T12:00:14+09:00",
  "items": [
+  {
+   "no": 128,
+   "name": "바이챈스 자동 세제 디스펜서",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/128.webp",
+   "cover_sm": "covers/128_sm.webp",
+   "link": "https://link.coupang.com/a/jwe5LuCHZI",
+   "reel": "https://www.instagram.com/reel/Dg_jh56h6Mb/",
+   "date": "2026-12-16",
+   "status": "live"
+  },
   {
    "no": 117,
    "name": "단미 미니 식품건조기",
