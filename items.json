@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T20:00:14+09:00",
+ "updated": "2026-12-16T21:00:01+09:00",
  "items": [
+  {
+   "no": 161,
+   "name": "체스 두는 로봇",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/161.webp",
+   "cover_sm": "covers/161_sm.webp",
+   "link": "https://link.coupang.com/a/jvWcBwQzAG",
+   "reel": null,
+   "date": "2026-12-16",
+   "status": "live"
+  },
+  {
+   "no": 160,
+   "name": "전동 롤러스케이트",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/160.webp",
+   "cover_sm": "covers/160_sm.webp",
+   "link": "https://link.coupang.com/a/jvWcuyRlcW",
+   "reel": null,
+   "date": "2026-12-16",
+   "status": "live"
+  },
+  {
+   "no": 159,
+   "name": "자동 변신 옵티머스",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/159.webp",
+   "cover_sm": "covers/159_sm.webp",
+   "link": "https://link.coupang.com/a/jvWcnDVb40",
+   "reel": null,
+   "date": "2026-12-16",
+   "status": "live"
+  },
   {
    "no": 118,
    "name": "카누들 쉐이프 이스케이프",
