@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T21:00:01+09:00",
+ "updated": "2026-12-17T12:00:14+09:00",
  "items": [
+  {
+   "no": 129,
+   "name": "커세어 제논 엣지",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/129.webp",
+   "cover_sm": "covers/129_sm.webp",
+   "link": "https://link.coupang.com/a/jxTZQcnBym",
+   "reel": "https://www.instagram.com/reel/DhCIZLBBHqF/",
+   "date": "2026-12-17",
+   "status": "live"
+  },
   {
    "no": 161,
    "name": "체스 두는 로봇",
