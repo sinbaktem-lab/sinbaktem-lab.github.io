@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-17T12:00:14+09:00",
+ "updated": "2026-12-17T20:00:15+09:00",
  "items": [
+  {
+   "no": 119,
+   "name": "전동 손톱깎이",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/119.webp",
+   "cover_sm": "covers/119_sm.webp",
+   "link": "https://link.coupang.com/a/jysiATNQC4",
+   "reel": "https://www.instagram.com/reel/DhC_MFmvtEJ/",
+   "date": "2026-12-17",
+   "status": "live"
+  },
   {
    "no": 129,
    "name": "커세어 제논 엣지",
