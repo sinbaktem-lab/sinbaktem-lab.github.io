@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T20:00:13+09:00",
+ "updated": "2026-12-19T12:00:12+09:00",
  "items": [
+  {
+   "no": 132,
+   "name": "벽타기 카멜레온 로봇",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/132.webp",
+   "cover_sm": "covers/132_sm.webp",
+   "link": "https://link.coupang.com/a/jBdNMysxUq",
+   "reel": "https://www.instagram.com/reel/DhHR6CSKZ37/",
+   "date": "2026-12-19",
+   "status": "live"
+  },
   {
    "no": 131,
    "name": "USB 트리 프로젝터",
