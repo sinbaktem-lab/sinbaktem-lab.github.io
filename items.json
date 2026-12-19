@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T20:00:13+09:00",
+ "updated": "2026-12-19T20:57:17+09:00",
  "items": [
+  {
+   "no": 177,
+   "name": "아이스볼 프레스",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/177.webp",
+   "cover_sm": "covers/177_sm.webp",
+   "link": "https://link.coupang.com/a/jAVV1VhAbc",
+   "reel": null,
+   "date": "2026-12-19",
+   "status": "live"
+  },
+  {
+   "no": 176,
+   "name": "롤 아이스크림 냉각판",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/176.webp",
+   "cover_sm": "covers/176_sm.webp",
+   "link": "https://link.coupang.com/a/jAVVUtaCqa",
+   "reel": null,
+   "date": "2026-12-19",
+   "status": "live"
+  },
+  {
+   "no": 175,
+   "name": "닌자 슬러시 메이커",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/175.webp",
+   "cover_sm": "covers/175_sm.webp",
+   "link": "https://link.coupang.com/a/jAVVNH1GtE",
+   "reel": null,
+   "date": "2026-12-19",
+   "status": "live"
+  },
   {
    "no": 133,
    "name": "거치대 다리 충전 케이블",
