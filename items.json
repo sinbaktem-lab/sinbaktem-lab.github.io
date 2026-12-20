@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T12:00:12+09:00",
+ "updated": "2026-12-20T20:00:13+09:00",
  "items": [
+  {
+   "no": 135,
+   "name": "틴도우 스팀 습식청소기 C7",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/135.webp",
+   "cover_sm": "covers/135_sm.webp",
+   "link": "https://link.coupang.com/a/jDq0AxQhXM",
+   "reel": "https://www.instagram.com/reel/DhKtt5YBr35/",
+   "date": "2026-12-20",
+   "status": "live"
+  },
   {
    "no": 134,
    "name": "포그니 가열식 가습기",
