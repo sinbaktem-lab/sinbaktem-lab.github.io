@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T20:00:13+09:00",
+ "updated": "2026-12-20T20:58:27+09:00",
  "items": [
+  {
+   "no": 180,
+   "name": "하늘 나는 상어 풍선",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/180.webp",
+   "cover_sm": "covers/180_sm.webp",
+   "link": "https://link.coupang.com/a/jCEYA8vAUC",
+   "reel": null,
+   "date": "2026-12-20",
+   "status": "live"
+  },
   {
    "no": 135,
    "name": "틴도우 스팀 습식청소기 C7",
