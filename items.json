@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T20:00:14+09:00",
+ "updated": "2026-12-21T20:51:41+09:00",
  "items": [
+  {
+   "no": 184,
+   "name": "투명 버블 텐트",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/184.webp",
+   "cover_sm": "covers/184_sm.webp",
+   "link": "https://link.coupang.com/a/jEfekJtRAW",
+   "reel": null,
+   "date": "2026-12-21",
+   "status": "live"
+  },
+  {
+   "no": 183,
+   "name": "접이식 카누",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/183.webp",
+   "cover_sm": "covers/183_sm.webp",
+   "link": "https://link.coupang.com/a/jEfedmb420",
+   "reel": null,
+   "date": "2026-12-21",
+   "status": "live"
+  },
   {
    "no": 137,
    "name": "해파리 무드등 스피커",
