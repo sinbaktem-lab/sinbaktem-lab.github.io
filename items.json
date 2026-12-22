@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T12:00:12+09:00",
+ "updated": "2026-12-22T20:00:14+09:00",
  "items": [
+  {
+   "no": 143,
+   "name": "아르셰 야채탈수기",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/143.webp",
+   "cover_sm": "covers/143_sm.webp",
+   "link": "https://link.coupang.com/a/jGKPIsdaXA",
+   "reel": "https://www.instagram.com/reel/DhP3kwOzP_v/",
+   "date": "2026-12-22",
+   "status": "live"
+  },
   {
    "no": 141,
    "name": "브랜든 이중 지퍼 압축 파우치",
