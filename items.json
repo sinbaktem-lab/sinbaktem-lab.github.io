@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23T20:00:12+09:00",
+ "updated": "2026-12-23T20:52:22+09:00",
  "items": [
+  {
+   "no": 193,
+   "name": "노래하는 올챙이 악기",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/193.webp",
+   "cover_sm": "covers/193_sm.webp",
+   "link": "https://link.coupang.com/a/jHzO98zkmy",
+   "reel": null,
+   "date": "2026-12-23",
+   "status": "live"
+  },
+  {
+   "no": 192,
+   "name": "초소형 턴테이블",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/192.webp",
+   "cover_sm": "covers/192_sm.webp",
+   "link": "https://link.coupang.com/a/jHzO2GQyUm",
+   "reel": null,
+   "date": "2026-12-23",
+   "status": "live"
+  },
+  {
+   "no": 191,
+   "name": "손가락 지샥 시계",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/191.webp",
+   "cover_sm": "covers/191_sm.webp",
+   "link": "https://link.coupang.com/a/jHzOVDj6ia",
+   "reel": null,
+   "date": "2026-12-23",
+   "status": "live"
+  },
   {
    "no": 148,
    "name": "양면 코너 벽시계",
