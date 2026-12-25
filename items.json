@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-25T20:00:14+09:00",
+ "updated": "2026-12-25T20:58:17+09:00",
  "items": [
+  {
+   "no": 206,
+   "name": "허공에 뜨는 펫",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/206.webp",
+   "cover_sm": "covers/206_sm.webp",
+   "link": "https://link.coupang.com/a/jKZ6TGEE2e",
+   "reel": null,
+   "date": "2026-12-25",
+   "status": "live"
+  },
+  {
+   "no": 205,
+   "name": "거대 로봇손 장갑",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/205.webp",
+   "cover_sm": "covers/205_sm.webp",
+   "link": "https://link.coupang.com/a/jKZ6MdRTQi",
+   "reel": null,
+   "date": "2026-12-25",
+   "status": "live"
+  },
+  {
+   "no": 204,
+   "name": "인형 나오는 오븐",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/204.webp",
+   "cover_sm": "covers/204_sm.webp",
+   "link": "https://link.coupang.com/a/jKZ6FlIPV6",
+   "reel": null,
+   "date": "2026-12-25",
+   "status": "live"
+  },
   {
    "no": 153,
    "name": "말 키링 에어 목베개",
