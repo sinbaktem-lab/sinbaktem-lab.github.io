@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:00:13+09:00",
+ "updated": "2026-12-25T13:40:29+09:00",
  "items": [
   {
    "no": 151,
@@ -22,6 +22,18 @@
    "cover_sm": "covers/198_sm.webp",
    "link": "https://link.coupang.com/a/jJgkJejY6u",
    "reel": null,
+   "date": "2026-12-24",
+   "status": "live"
+  },
+  {
+   "no": 150,
+   "name": "비누 가루 디스펜서",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/150.webp",
+   "cover_sm": "covers/150_sm.webp",
+   "link": "https://link.coupang.com/a/jLinaH6SlM",
+   "reel": "https://www.instagram.com/reel/DhVAx7dhcc7/",
    "date": "2026-12-24",
    "status": "live"
   },
