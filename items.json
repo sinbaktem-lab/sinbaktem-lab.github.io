@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T20:00:15+09:00",
+ "updated": "2026-12-26T20:51:15+09:00",
  "items": [
+  {
+   "no": 213,
+   "name": "배터리로 도는 전자레인지",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/213.webp",
+   "cover_sm": "covers/213_sm.webp",
+   "link": "https://link.coupang.com/a/jMNKmRg9Fk",
+   "reel": null,
+   "date": "2026-12-26",
+   "status": "live"
+  },
   {
    "no": 155,
    "name": "닌자 크리스피 유리 에어프라이어",
