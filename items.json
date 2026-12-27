@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T12:00:12+09:00",
+ "updated": "2026-12-27T20:00:12+09:00",
  "items": [
+  {
+   "no": 157,
+   "name": "바네 프레임",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/157.webp",
+   "cover_sm": "covers/157_sm.webp",
+   "link": "https://link.coupang.com/a/jO3kMEYbRc",
+   "reel": "https://www.instagram.com/reel/DhcvTfdsoiY/",
+   "date": "2026-12-27",
+   "status": "live"
+  },
   {
    "no": 156,
    "name": "히든포켓 후드 집업",
