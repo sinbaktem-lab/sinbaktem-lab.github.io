@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-27T20:00:12+09:00",
+ "updated": "2026-12-27T20:50:23+09:00",
  "items": [
+  {
+   "no": 218,
+   "name": "가사 뜨는 투명 스피커",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/218.webp",
+   "cover_sm": "covers/218_sm.webp",
+   "link": "https://link.coupang.com/a/jOknwuB9eS",
+   "reel": null,
+   "date": "2026-12-27",
+   "status": "live"
+  },
+  {
+   "no": 217,
+   "name": "끝없이 도는 구슬 레일",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/217.webp",
+   "cover_sm": "covers/217_sm.webp",
+   "link": "https://link.coupang.com/a/jOknoLy5XU",
+   "reel": null,
+   "date": "2026-12-27",
+   "status": "live"
+  },
+  {
+   "no": 216,
+   "name": "바람으로 걷는 로봇",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/216.webp",
+   "cover_sm": "covers/216_sm.webp",
+   "link": "https://link.coupang.com/a/jOknhwY192",
+   "reel": null,
+   "date": "2026-12-27",
+   "status": "live"
+  },
   {
    "no": 157,
    "name": "바네 프레임",
