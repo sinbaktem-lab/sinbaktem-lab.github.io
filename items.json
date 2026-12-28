@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-28T20:00:13+09:00",
+ "updated": "2026-12-28T20:59:03+09:00",
  "items": [
+  {
+   "no": 223,
+   "name": "손으로 펌프질하는 물총",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/223.webp",
+   "cover_sm": "covers/223_sm.webp",
+   "link": "https://link.coupang.com/a/jPUwySbHIi",
+   "reel": null,
+   "date": "2026-12-28",
+   "status": "live"
+  },
   {
    "no": 163,
    "name": "자석 샤워기 거치대",
