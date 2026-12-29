@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T20:00:15+09:00",
+ "updated": "2026-12-29T20:54:24+09:00",
  "items": [
+  {
+   "no": 230,
+   "name": "스윙잉 스틱",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/230.webp",
+   "cover_sm": "covers/230_sm.webp",
+   "link": "https://link.coupang.com/a/jRxtu11tQG",
+   "reel": null,
+   "date": "2026-12-29",
+   "status": "live"
+  },
+  {
+   "no": 229,
+   "name": "나무 영사기",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/229.webp",
+   "cover_sm": "covers/229_sm.webp",
+   "link": "https://link.coupang.com/a/jRxtnHRhJs",
+   "reel": null,
+   "date": "2026-12-29",
+   "status": "live"
+  },
+  {
+   "no": 228,
+   "name": "CMY 큐브",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/228.webp",
+   "cover_sm": "covers/228_sm.webp",
+   "link": "https://link.coupang.com/a/jRxtgCsenA",
+   "reel": null,
+   "date": "2026-12-29",
+   "status": "live"
+  },
   {
    "no": 166,
    "name": "단미 원형 1구 인덕션",
