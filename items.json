@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T12:00:15+09:00",
+ "updated": "2026-12-30T20:00:15+09:00",
  "items": [
+  {
+   "no": 169,
+   "name": "버튼 주먹 키링",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/169.webp",
+   "cover_sm": "covers/169_sm.webp",
+   "link": "https://link.coupang.com/a/jT129WREce",
+   "reel": "https://www.instagram.com/reel/Dhkds6aAINK/",
+   "date": "2026-12-30",
+   "status": "live"
+  },
   {
    "no": 168,
    "name": "지문인식 미니 자물쇠",
