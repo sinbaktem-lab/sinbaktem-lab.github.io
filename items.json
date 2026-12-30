@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T20:00:15+09:00",
+ "updated": "2026-12-30T20:58:07+09:00",
  "items": [
+  {
+   "no": 233,
+   "name": "플라잉 나비",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/233.webp",
+   "cover_sm": "covers/233_sm.webp",
+   "link": "https://link.coupang.com/a/jTdMk8xuh2",
+   "reel": null,
+   "date": "2026-12-30",
+   "status": "live"
+  },
   {
    "no": 169,
    "name": "버튼 주먹 키링",
