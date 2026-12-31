@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-31T20:00:13+09:00",
+ "updated": "2026-12-31T20:55:12+09:00",
  "items": [
+  {
+   "no": 237,
+   "name": "바나나 건반 키트",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/237.webp",
+   "cover_sm": "covers/237_sm.webp",
+   "link": "https://link.coupang.com/a/jU0wI1yl1U",
+   "reel": null,
+   "date": "2026-12-31",
+   "status": "live"
+  },
+  {
+   "no": 236,
+   "name": "구슬이 계산하는 기계",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/236.webp",
+   "cover_sm": "covers/236_sm.webp",
+   "link": "https://link.coupang.com/a/jU0wBxTU6u",
+   "reel": null,
+   "date": "2026-12-31",
+   "status": "live"
+  },
+  {
+   "no": 235,
+   "name": "외줄 타는 외발 로봇",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/235.webp",
+   "cover_sm": "covers/235_sm.webp",
+   "link": "https://link.coupang.com/a/jU0wuBAoh2",
+   "reel": null,
+   "date": "2026-12-31",
+   "status": "live"
+  },
   {
    "no": 171,
    "name": "매직 워터 엘프 젤리 만들기 키트",
