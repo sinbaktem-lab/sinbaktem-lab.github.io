@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T20:00:55+09:00",
+ "updated": "2027-01-01T20:57:26+09:00",
  "items": [
+  {
+   "no": 244,
+   "name": "빛으로 도는 지구본",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/244.webp",
+   "cover_sm": "covers/244_sm.webp",
+   "link": "https://link.coupang.com/a/jWA4iwc7tS",
+   "reel": null,
+   "date": "2027-01-01",
+   "status": "live"
+  },
   {
    "no": 174,
    "name": "와이어 치즈 슬라이서 도마",
