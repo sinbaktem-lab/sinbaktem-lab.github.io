@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-02T12:00:12+09:00",
+ "updated": "2027-01-02T20:00:15+09:00",
  "items": [
+  {
+   "no": 172,
+   "name": "에어메이드 글라이드S",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/172.webp",
+   "cover_sm": "covers/172_sm.webp",
+   "link": "https://link.coupang.com/a/jY0LlwsJhs",
+   "reel": "https://www.instagram.com/reel/DhsL-SthB0b/",
+   "date": "2027-01-02",
+   "status": "live"
+  },
   {
    "no": 173,
    "name": "공룡 그릇 걸이 식힘팬",
