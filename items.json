@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-02T20:00:15+09:00",
+ "updated": "2027-01-02T21:00:45+09:00",
  "items": [
+  {
+   "no": 247,
+   "name": "거실을 달리는 마리오카트",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/247.webp",
+   "cover_sm": "covers/247_sm.webp",
+   "link": "https://link.coupang.com/a/jXYs3ocaNE",
+   "reel": null,
+   "date": "2027-01-02",
+   "status": "live"
+  },
+  {
+   "no": 246,
+   "name": "자동 줄넘기 기계",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/246.webp",
+   "cover_sm": "covers/246_sm.webp",
+   "link": "https://link.coupang.com/a/jXYsVJgPWC",
+   "reel": null,
+   "date": "2027-01-02",
+   "status": "live"
+  },
+  {
+   "no": 245,
+   "name": "입고 부딪치는 투명 공",
+   "blurb": "",
+   "category": "생활",
+   "cover": "covers/245.webp",
+   "cover_sm": "covers/245_sm.webp",
+   "link": "https://link.coupang.com/a/jXYsOZLjQO",
+   "reel": null,
+   "date": "2027-01-02",
+   "status": "live"
+  },
   {
    "no": 172,
    "name": "에어메이드 글라이드S",
